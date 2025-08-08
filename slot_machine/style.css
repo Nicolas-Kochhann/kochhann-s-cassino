@@ -1,0 +1,84 @@
+@import url('https://fonts.googleapis.com/css2?family=Elsie:wght@400;900&display=swap');
+
+*,
+*::before,
+*::after{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Elsie", serif;
+}
+
+html,
+body,
+.container{
+    height: 100vh;
+    width: 100vw;
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    background-color: rgb(204, 0, 0);
+}
+
+.score{
+    font-size: 1.5rem;
+    color: gold;
+
+    padding-bottom: 1%;
+}
+
+.machine{
+    height: 55%;
+    width: 75%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    border-radius: 30px;
+
+    background-color: black;
+}
+
+.machine figure{
+    height: 200px;
+    width: 200px;
+}
+
+.machine img{
+    height: 100%;
+    width: 100%;
+}
+
+.emotes{
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    margin-bottom: 3%;
+}
+
+.roll-button{
+    height: 10%;
+    width: 30%;
+    
+    border-radius: 12px;
+
+    background-color: rgb(255, 217, 0);
+    z-index: 10;
+    cursor: pointer;
+    border: none;
+    font-size: 1.5rem;
+    font-weight: bold;
+    transition: box-shadow 0.2s;
+}
+
+.roll-button:hover{
+    box-shadow: 0 0 50px 3px rgba(255, 217, 0, 0.897)
+}
